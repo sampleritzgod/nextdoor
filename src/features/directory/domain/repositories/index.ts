@@ -1,0 +1,3 @@
+// Repository interfaces (ports)
+
+export {};

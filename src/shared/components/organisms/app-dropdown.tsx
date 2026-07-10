@@ -1,0 +1,16 @@
+export {
+  DropdownMenu as AppDropdown,
+  DropdownMenuTrigger as AppDropdownTrigger,
+  DropdownMenuContent as AppDropdownContent,
+  DropdownMenuItem as AppDropdownItem,
+  DropdownMenuCheckboxItem as AppDropdownCheckboxItem,
+  DropdownMenuRadioGroup as AppDropdownRadioGroup,
+  DropdownMenuRadioItem as AppDropdownRadioItem,
+  DropdownMenuLabel as AppDropdownLabel,
+  DropdownMenuSeparator as AppDropdownSeparator,
+  DropdownMenuShortcut as AppDropdownShortcut,
+  DropdownMenuGroup as AppDropdownGroup,
+  DropdownMenuSub as AppDropdownSub,
+  DropdownMenuSubContent as AppDropdownSubContent,
+  DropdownMenuSubTrigger as AppDropdownSubTrigger,
+} from "@/shared/components/ui/dropdown-menu";

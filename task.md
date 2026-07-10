@@ -1,0 +1,24 @@
+# Redesign Checklist
+
+- [x] Overhaul CSS Design System (src/app/globals.css)
+- [x] Redesign Public Navbar and Footer Layout (app-navbar.tsx, public-footer.tsx)
+- [x] Redesign Landing Page (landing-page.tsx)
+  - [x] Transform Hero into 2-Column Desktop Grid
+  - [x] Format sections to alternate white and light gray (#F8FAFC)
+  - [x] Redesign all landing page cards
+- [x] Redesign Authenticated Pages
+  - [x] Feed Page (feed/page.tsx)
+  - [x] Marketplace Page (marketplace/page.tsx)
+  - [x] Community Dashboard (community-dashboard.tsx)
+  - [x] Events Page (events/page.tsx)
+  - [x] Alerts Page (alerts/page.tsx)
+  - [x] Settings Page (settings/page.tsx)
+  - [x] Profile Page (profile-view.tsx)
+  - [x] Jobs Page (jobs/page.tsx - placeholder to mock)
+  - [x] Admin Page (admin/page.tsx - placeholder to mock)
+  - [x] Chat Page (chat/page.tsx - placeholder to mock)
+  - [x] Directory Page (directory/page.tsx - placeholder to mock)
+  - [x] Lost & Found Page (lost-found/page.tsx - placeholder to mock)
+- [x] Verification
+  - [x] Build project (npm run build)
+  - [x] Visual walkthrough
